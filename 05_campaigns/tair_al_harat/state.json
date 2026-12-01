@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "ruleset": "SRD 5.2.1 / D&D 2024",
+  "campaign_name": "Таир Аль Харат — Хроники Фаэруна",
+  "session": 0,
+  "in_game_date": "1 Миртула, 1501 DR",
+  "party": [
+    {
+      "id": "tair_al_harat",
+      "name": "Таир Аль Харат",
+      "species": "Human",
+      "background": "Acolyte",
+      "alignment": "Chaotic Neutral",
+      "classes": [
+        {
+          "class": "Sorcerer",
+          "level": 1,
+          "subclass": null
+        }
+      ],
+      "level": 1,
+      "xp": 0,
+      "ability_scores": {
+        "str": 9,
+        "dex": 13,
+        "con": 12,
+        "int": 13,
+        "wis": 13,
+        "cha": 16
+      },
+      "ability_modifiers": {
+        "str": -1,
+        "dex": 1,
+        "con": 1,
+        "int": 1,
+        "wis": 1,
+        "cha": 3
+      },
+      "proficiency_bonus": 2,
+      "proficiencies": {
+        "saving_throws": [
+          "con",
+          "cha"
+        ],
+        "skills": [
+          "Deception",
+          "Intimidation",
+          "Persuasion",
+          "Insight",
+          "Religion"
+        ],
+        "expertise": [],
+        "weapons": [
+          "Simple weapons"
+        ],
+        "armor": [],
+        "tools": [
+          "Calligrapher's Supplies"
+        ],
+        "languages": [
+          "Common",
+          "Draconic",
+          "Elvish",
+          "Primordial"
+        ]
+      },
+      "hp": {
+        "current": 7,
+        "max": 7,
+        "temporary": 0
+      },
+      "ac": 11,
+      "speed": 30,
+      "initiative": {
+        "modifier": 1,
+        "roll": null
+      },
+      "hit_dice": [
+        {
+          "die": "d6",
+          "max": 1,
+          "remaining": 1
+        }
+      ],
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "heroic_inspiration": false,
+      "spellcasting": {
+        "sources": [
+          {
+            "source": "Sorcerer",
+            "ability": "cha",
+            "attack_bonus": 5,
+            "save_dc": 13,
+            "cantrips": [
+              "Sorcerous Burst",
+              "Minor Illusion",
+              "Ray of Frost",
+              "Fire Bolt"
+            ],
+            "prepared": [
+              "Magic Missile",
+              "Mage Armor"
+            ]
+          },
+          {
+            "source": "Magic Initiate Cleric",
+            "ability": "cha",
+            "attack_bonus": 5,
+            "save_dc": 13,
+            "cantrips": [
+              "Thaumaturgy",
+              "Light"
+            ],
+            "prepared": [
+              "Cure Wounds"
+            ]
+          },
+          {
+            "source": "Magic Initiate Wizard",
+            "ability": "cha",
+            "attack_bonus": 5,
+            "save_dc": 13,
+            "cantrips": [
+              "Mage Hand",
+              "Prestidigitation"
+            ],
+            "prepared": [
+              "Find Familiar"
+            ]
+          }
+        ],
+        "slots": {
+          "1": {
+            "max": 2,
+            "remaining": 2
+          },
+          "2": {
+            "max": 0,
+            "remaining": 0
+          },
+          "3": {
+            "max": 0,
+            "remaining": 0
+          },
+          "4": {
+            "max": 0,
+            "remaining": 0
+          },
+          "5": {
+            "max": 0,
+            "remaining": 0
+          },
+          "6": {
+            "max": 0,
+            "remaining": 0
+          },
+          "7": {
+            "max": 0,
+            "remaining": 0
+          },
+          "8": {
+            "max": 0,
+            "remaining": 0
+          },
+          "9": {
+            "max": 0,
+            "remaining": 0
+          }
+        },
+        "pact_magic": {
+          "level": null,
+          "max": 0,
+          "remaining": 0
+        },
+        "concentration": null
+      },
+      "weapon_mastery": [],
+      "inventory": [
+        {
+          "name": "Component Pouch",
+          "quantity": 1
+        },
+        {
+          "name": "Incense for Find Familiar",
+          "quantity": 1,
+          "value_gp": 10
+        },
+        {
+          "name": "Dagger",
+          "quantity": 1
+        },
+        {
+          "name": "Backpack",
+          "quantity": 1
+        },
+        {
+          "name": "Bedroll",
+          "quantity": 1
+        },
+        {
+          "name": "Oil flask",
+          "quantity": 2
+        },
+        {
+          "name": "Rations",
+          "quantity": 10
+        },
+        {
+          "name": "Rope (50 ft)",
+          "quantity": 1
+        },
+        {
+          "name": "Torch",
+          "quantity": 10
+        },
+        {
+          "name": "Tinderbox",
+          "quantity": 1
+        },
+        {
+          "name": "Waterskin",
+          "quantity": 1
+        },
+        {
+          "name": "Healer's Kit",
+          "quantity": 1,
+          "uses": 10
+        },
+        {
+          "name": "Traveler's Clothes",
+          "quantity": 1
+        },
+        {
+          "name": "Robe",
+          "quantity": 1
+        },
+        {
+          "name": "Holy Symbol of Shar",
+          "quantity": 1
+        },
+        {
+          "name": "Prayer Book of Shar",
+          "quantity": 1
+        },
+        {
+          "name": "Calligrapher's Supplies",
+          "quantity": 1
+        },
+        {
+          "name": "Parchment",
+          "quantity": 10
+        }
+      ],
+      "currency": {
+        "cp": 0,
+        "sp": 0,
+        "ep": 0,
+        "gp": 4,
+        "pp": 0
+      },
+      "active_conditions": [],
+      "exhaustion": 0,
+      "features": [
+        "Resourceful",
+        "Skillful",
+        "Versatile",
+        "Spellcasting",
+        "Innate Sorcery"
+      ],
+      "feats": [
+        "Magic Initiate (Cleric; CHA)",
+        "Magic Initiate (Wizard; CHA)"
+      ],
+      "resources": [
+        {
+          "name": "Innate Sorcery",
+          "max": 2,
+          "remaining": 2
+        },
+        {
+          "name": "Magic Initiate Cleric free casting",
+          "max": 1,
+          "remaining": 1
+        },
+        {
+          "name": "Magic Initiate Wizard free casting",
+          "max": 1,
+          "remaining": 1
+        }
+      ],
+      "backstory": "Место рождения неизвестно, предположительно Калимшан. В 3 года похищен Орденом Тёмной Луны Шар, воспитан в закрытом монастыре как послушник и магический убийца, подвергался магическим экспериментам. В 9 лет обнаружилось общение с невидимым духом пруда и знание Первичного. Духи сообщали слухи, которыми Таир пользовался для сопротивления учителям. В 14 лет прочитал в архиве, что отец заключил договор с джинном, спасая мать при родах; с рождения на левом плече бледная печать. Условия договора, имена и судьба родителей неизвестны. В 16 лет при попытке учителей убить его произошёл неконтролируемый выброс магии, погибли все обитатели монастыря. Очнулся спустя несколько часов без памяти о выбросе, забрал пожитки и кинжал убийцы, бежал. Почти год добирался до Побережья Мечей по слухам торговца о земле возможностей. Не хотел быть убийцей. Ненавидит богов и их служителей, считает их эгоистичными и лицемерными. Знаки Шар хранит как напоминание о виновниках украденного детства. Ценит свободу, не желает служить, интересуется природой и духами, мало интересуется общением с людьми. Конкретной цели нет; в глубине души ищет покой и искупление, не считает наследие воспитания полностью стираемым.",
+      "notes": "Мужчина, 17 лет, 176 см, 47 кг, Medium. Худой, слегка сутулый, тонкая талия, острые черты и скулы, волосы выбриты по бокам, чёлка на лицо, цвет не определён; тёмно-карие глаза с жёлтыми крапинками, недоверчивый прищур, длинные тонкие пальцы, острые колени. Согласованные исключения: Первичный как четвёртый язык; восприимчивость к стихийным духам, которые могут сами вступить в контакт, без автоматического обнаружения, истинного зрения или контроля. Печать без стартовых боевых бонусов. Катастрофический выброс — исключительное событие, не доступная способность. Подкласс не выбран. Фамильяр не призван. Герой не обязан искать родителей или искупление через религию. Подтверждённые характеристики сохранены; предыдущие броски были заявлены в чате, но независимого подтверждения выполнения Python нет. Героическое вдохновение до первого подтверждённого длительного отдыха не установлено."
+    }
+  ],
+  "location": "Побережье Мечей; точное стартовое место определяется мастером при открытии сцены",
+  "active_quests": [],
+  "notes": "Независимая кампания. Сессия 0, создание завершено, игровая сцена не начата. Стартовая дата согласована, время суток не определено. Игрок управляет только Таиром. Следовать философии проекта DnD_Философия_кампании.md. Не переносить другие кампании. Личные ресурсы в party[0], общих ресурсов нет. Актуальные книги 2025 найдены на Drive, содержание ещё не проверено. Перед применением спорной механики сверять SRD 5.2.1.",
+  "recent_events": [
+    "Создание персонажа завершено; до первой игровой сцены."
+  ],
+  "npcs": [],
+  "party_resources": {
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "inventory": []
+  },
+  "combat": {
+    "active": false,
+    "round": 0,
+    "turn_index": null,
+    "initiative_order": [],
+    "combatants": []
+  }
+}
