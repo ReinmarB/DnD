@@ -1,0 +1,909 @@
+{
+  "version": 1,
+  "rules": "D&D 2024 / SRD 5.2.1; campaign friendly_fire.md",
+  "as_of": "7 Миртула 1501 DR 06:00",
+  "method": "Мастерская генерация point buy/стандартные исходные параметры, без заявленных случайных бросков. Опыт, деньги и ранее не названное снаряжение установлены мастером как стартовые значения; не выводятся из возраста или стажа. Уже сыгранные события не пересчитываются. Полуэльф Нелла — происхождение, механика человека 2024. Известные игроку факты отдельно от новых мастерских деталей; скрытые мотивы не раскрывать в игре.",
+  "continuity": "Не переписывать ядро личности ради сцены. Изменения мотивов, отношений и убеждений фиксировать с датой, событием и причиной. NPC самостоятельно выбирают действия, реакции, цели и расход ресурсов. Не считать согласие на пробное задание постоянным членством. Вести XP, HP, ячейки, расходники и личные деньги индивидуально. Не выдумывать действия задним числом.",
+  "companions": [
+    {
+      "id": "nella",
+      "name": "Нелла",
+      "species": "Human (полуэльф по происхождению, механика Human 2024)",
+      "class": "Ranger",
+      "background": "Guide",
+      "hd": 10,
+      "ac": 14,
+      "armor": "Studded Leather",
+      "xp": 150,
+      "skills": [
+        "Stealth",
+        "Survival",
+        "Perception",
+        "Nature",
+        "Animal Handling",
+        "Acrobatics"
+      ],
+      "saves": [
+        "str",
+        "dex"
+      ],
+      "tools": [
+        "Cartographer's Tools"
+      ],
+      "languages": [
+        "Common",
+        "Elvish",
+        "Dwarvish"
+      ],
+      "feats": [
+        "Magic Initiate (Druid; WIS)",
+        "Alert"
+      ],
+      "features": [
+        "Resourceful",
+        "Skillful",
+        "Versatile",
+        "Favored Enemy",
+        "Weapon Mastery"
+      ],
+      "mastery": {
+        "Longbow": "Slow",
+        "Shortsword": "Vex"
+      },
+      "attacks": [
+        [
+          "Longbow",
+          5,
+          "1d8+3 piercing",
+          "150/600"
+        ],
+        [
+          "Shortsword",
+          5,
+          "1d6+3 piercing",
+          "5"
+        ]
+      ],
+      "spells": {
+        "ability": "wis",
+        "cantrips": [
+          "Guidance",
+          "Druidcraft"
+        ],
+        "prepared": [
+          "Cure Wounds",
+          "Goodberry",
+          "Hunter's Mark",
+          "Speak with Animals (Magic Initiate)"
+        ],
+        "slots": 2,
+        "dc": 12,
+        "attack": 4
+      },
+      "resources": {
+        "Hunter's Mark free": 2,
+        "Magic Initiate free": 1,
+        "Heroic Inspiration": 1
+      },
+      "gear": [
+        "Longbow",
+        "Shortsword",
+        "Studded Leather",
+        "Dagger",
+        "Quiver: 28 arrows",
+        "Spare bowstring (Вара купила; передача не подтверждена)",
+        "Explorer's Pack",
+        "Cartographer's Tools"
+      ],
+      "cash": 22,
+      "personality": {
+        "core": "Общительная, любознательная, наблюдательная, дорожит самостоятельностью. Шутит, чтобы снять напряжение, но умеет быть серьёзной.",
+        "values": "Семья, свобода, верность товарищам, открытие нового.",
+        "flaws": "Иногда недооценивает опасность из любопытства; не любит затяжные конфликты.",
+        "goals": "Увидеть неизведанные места, заработать на самостоятельные путешествия, регулярно навещать семью.",
+        "boundaries": "Не бросает близких ради чужой славы; не согласна на бессмысленную жестокость.",
+        "voice": "Живой разговорный тон, шутки, прямые вопросы.",
+        "tactics": "Держит дистанцию, меняет угол обстрела, разведка и следы; Hunter's Mark при длительном бою, лечение при необходимости.",
+        "relationships": "Таир — дружеское доверие после каравана, не безусловное согласие; Вара — дружеский интерес; Лириэль — симпатия к юмору; остальные новые знакомые."
+      },
+      "ability_scores": {
+        "str": 10,
+        "dex": 16,
+        "con": 13,
+        "int": 10,
+        "wis": 15,
+        "cha": 10
+      },
+      "modifiers": {
+        "str": 0,
+        "dex": 3,
+        "con": 1,
+        "int": 0,
+        "wis": 2,
+        "cha": 0
+      },
+      "level": 1,
+      "proficiency_bonus": 2,
+      "hp": {
+        "max": 11,
+        "current": 11
+      },
+      "hit_dice": {
+        "die": "d10",
+        "remaining": 1,
+        "max": 1
+      },
+      "speed": 30,
+      "initiative": 5,
+      "saving_throws": {
+        "str": 2,
+        "dex": 5,
+        "con": 1,
+        "int": 0,
+        "wis": 2,
+        "cha": 0
+      },
+      "skill_bonuses": {
+        "Stealth": 5,
+        "Survival": 4,
+        "Perception": 4,
+        "Nature": 2,
+        "Animal Handling": 4,
+        "Acrobatics": 5
+      },
+      "passive_perception": 14,
+      "conditions": [],
+      "exhaustion": 0,
+      "concentration": null,
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "status": "пробный участник, самостоятельный NPC",
+      "xp_next": 300
+    },
+    {
+      "id": "vara",
+      "name": "Вара Каменная Песня",
+      "species": "Goliath (Stone ancestry)",
+      "class": "Barbarian",
+      "background": "Soldier",
+      "hd": 12,
+      "ac": 15,
+      "armor": "Unarmored Defense",
+      "xp": 100,
+      "skills": [
+        "Athletics",
+        "Intimidation",
+        "Survival",
+        "Perception"
+      ],
+      "saves": [
+        "str",
+        "con"
+      ],
+      "tools": [
+        "Gaming Set (chess)"
+      ],
+      "languages": [
+        "Common",
+        "Giant",
+        "Dwarvish"
+      ],
+      "feats": [
+        "Savage Attacker"
+      ],
+      "features": [
+        "Rage",
+        "Unarmored Defense",
+        "Weapon Mastery",
+        "Powerful Build",
+        "Stone's Endurance"
+      ],
+      "mastery": {
+        "Greatsword": "Graze",
+        "Javelin": "Slow"
+      },
+      "attacks": [
+        [
+          "Greatsword",
+          5,
+          "2d6+3 slashing",
+          "5"
+        ],
+        [
+          "Javelin",
+          5,
+          "1d6+3 piercing",
+          "30/120"
+        ]
+      ],
+      "resources": {
+        "Rage": 2,
+        "Stone's Endurance": 2
+      },
+      "gear": [
+        "Greatsword",
+        "4 Javelins",
+        "Explorer's Pack",
+        "Green cloak",
+        "Wooden goat carving",
+        "Carving knife",
+        "5 extra rations",
+        "50 ft rope",
+        "Whetstone",
+        "Cooking pot",
+        "Spare bowstring",
+        "3 tinderboxes"
+      ],
+      "cash": 13,
+      "personality": {
+        "core": "Прямолинейная, терпеливая, физически уверенная, практичная, спокойная вне боя.",
+        "values": "Взаимная защита, честный труд, свобода выбора, горы и семья.",
+        "flaws": "Упряма, неохотно признаёт собственную слабость, иногда решает задачу силой раньше переговоров.",
+        "goals": "Найти достойных товарищей и работу интереснее охраны обозов; стать искусной резчицей.",
+        "boundaries": "Не бросает товарищей, не принимает слепого подчинения и бессмысленного насилия.",
+        "voice": "Короткие фразы, сухой юмор, горные сравнения.",
+        "tactics": "Передовая, ярость при серьёзной угрозе, закрывает подходы, перемещается ради свободного сектора союзников; Stone's Endurance реакцией на урон.",
+        "relationships": "Таир — уважение к заботе о животных и ночной тревоге; Нелла — дружеская симпатия; Лириэль — нравится её искренность; Брандор — уважение после шахмат."
+      },
+      "ability_scores": {
+        "str": 16,
+        "dex": 14,
+        "con": 16,
+        "int": 8,
+        "wis": 10,
+        "cha": 10
+      },
+      "modifiers": {
+        "str": 3,
+        "dex": 2,
+        "con": 3,
+        "int": -1,
+        "wis": 0,
+        "cha": 0
+      },
+      "level": 1,
+      "proficiency_bonus": 2,
+      "hp": {
+        "max": 15,
+        "current": 15
+      },
+      "hit_dice": {
+        "die": "d12",
+        "remaining": 1,
+        "max": 1
+      },
+      "speed": 35,
+      "initiative": 2,
+      "saving_throws": {
+        "str": 5,
+        "dex": 2,
+        "con": 5,
+        "int": -1,
+        "wis": 0,
+        "cha": 0
+      },
+      "skill_bonuses": {
+        "Athletics": 5,
+        "Intimidation": 2,
+        "Survival": 2,
+        "Perception": 2
+      },
+      "passive_perception": 12,
+      "conditions": [],
+      "exhaustion": 0,
+      "concentration": null,
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "status": "пробный участник, самостоятельный NPC",
+      "xp_next": 300
+    },
+    {
+      "id": "liriel",
+      "name": "Лириэль Лунная Ветвь",
+      "species": "Elf (High Elf)",
+      "class": "Bard",
+      "background": "Entertainer",
+      "hd": 8,
+      "ac": 13,
+      "armor": "Leather",
+      "xp": 100,
+      "skills": [
+        "Performance",
+        "Persuasion",
+        "Insight",
+        "Arcana",
+        "History",
+        "Perception"
+      ],
+      "saves": [
+        "dex",
+        "cha"
+      ],
+      "tools": [
+        "Lute",
+        "Flute",
+        "Viol"
+      ],
+      "languages": [
+        "Common",
+        "Elvish",
+        "Sylvan"
+      ],
+      "feats": [
+        "Musician"
+      ],
+      "features": [
+        "Bardic Inspiration",
+        "Spellcasting",
+        "Darkvision 60",
+        "Fey Ancestry",
+        "Trance",
+        "Elven Lineage (Prestidigitation; INT)"
+      ],
+      "mastery": {},
+      "attacks": [
+        [
+          "Rapier",
+          4,
+          "1d8+2 piercing",
+          "5"
+        ],
+        [
+          "Dagger",
+          4,
+          "1d4+2 piercing",
+          "20/60"
+        ]
+      ],
+      "spells": {
+        "ability": "cha",
+        "cantrips": [
+          "Vicious Mockery",
+          "Minor Illusion"
+        ],
+        "species_cantrips": [
+          "Prestidigitation (INT)"
+        ],
+        "prepared": [
+          "Detect Magic",
+          "Healing Word",
+          "Dissonant Whispers",
+          "Faerie Fire"
+        ],
+        "slots": 2,
+        "dc": 13,
+        "attack": 5
+      },
+      "resources": {
+        "Bardic Inspiration d6": 3
+      },
+      "gear": [
+        "Rapier",
+        "Dagger",
+        "Leather",
+        "Lute",
+        "Flute",
+        "Viol",
+        "Entertainer's Pack",
+        "Notebook",
+        "Magnifying glass"
+      ],
+      "cash": 12,
+      "personality": {
+        "core": "Ироничная, внимательная к оттенкам речи, артистичная, самостоятельная, любопытна к магии.",
+        "values": "Свобода творчества, равноправие, достоинство, честность.",
+        "flaws": "Скрывает уязвимость за остроумием; иногда переоценивает возможность договориться.",
+        "goals": "Пополнить дорожную казну, совершенствовать музыку, путешествовать и собирать истории; сохранять собственные выступления.",
+        "boundaries": "Не убийство невиновных, не подчинение как слуге; уважает чужие личные границы.",
+        "voice": "Мягкий голос, точные формулировки, лёгкая ирония.",
+        "tactics": "Faerie Fire для группы, Healing Word для упавших, Dissonant Whispers для дистанции, вдохновение и заговоры; бережёт концентрацию.",
+        "relationships": "Таир — интерес к необычной магии, уважает закрытые темы; Вара и Нелла — приятная компания; Мира — доброжелательное знакомство; остальные новые."
+      },
+      "ability_scores": {
+        "str": 8,
+        "dex": 14,
+        "con": 13,
+        "int": 12,
+        "wis": 10,
+        "cha": 16
+      },
+      "modifiers": {
+        "str": -1,
+        "dex": 2,
+        "con": 1,
+        "int": 1,
+        "wis": 0,
+        "cha": 3
+      },
+      "level": 1,
+      "proficiency_bonus": 2,
+      "hp": {
+        "max": 9,
+        "current": 9
+      },
+      "hit_dice": {
+        "die": "d8",
+        "remaining": 1,
+        "max": 1
+      },
+      "speed": 30,
+      "initiative": 2,
+      "saving_throws": {
+        "str": -1,
+        "dex": 4,
+        "con": 1,
+        "int": 1,
+        "wis": 0,
+        "cha": 5
+      },
+      "skill_bonuses": {
+        "Performance": 5,
+        "Persuasion": 5,
+        "Insight": 2,
+        "Arcana": 3,
+        "History": 3,
+        "Perception": 2
+      },
+      "passive_perception": 12,
+      "conditions": [],
+      "exhaustion": 0,
+      "concentration": null,
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "status": "пробный участник, самостоятельный NPC",
+      "xp_next": 300
+    },
+    {
+      "id": "brandor",
+      "name": "Брандор Хейл",
+      "species": "Human",
+      "class": "Fighter",
+      "background": "Soldier",
+      "hd": 10,
+      "ac": 18,
+      "armor": "Chain Mail + Shield",
+      "xp": 150,
+      "skills": [
+        "Athletics",
+        "Intimidation",
+        "Perception",
+        "Insight",
+        "Survival"
+      ],
+      "saves": [
+        "str",
+        "con"
+      ],
+      "tools": [
+        "Gaming Set (chess)"
+      ],
+      "languages": [
+        "Common",
+        "Dwarvish",
+        "Orc"
+      ],
+      "feats": [
+        "Savage Attacker",
+        "Tough"
+      ],
+      "features": [
+        "Resourceful",
+        "Skillful",
+        "Versatile",
+        "Second Wind",
+        "Fighting Style: Protection",
+        "Weapon Mastery"
+      ],
+      "mastery": {
+        "Longsword": "Sap",
+        "Spear": "Sap",
+        "Light Crossbow": "Slow"
+      },
+      "attacks": [
+        [
+          "Longsword",
+          5,
+          "1d8+3 slashing",
+          "5"
+        ],
+        [
+          "Spear",
+          5,
+          "1d6+3 piercing",
+          "20/60"
+        ],
+        [
+          "Light Crossbow",
+          3,
+          "1d8+1 piercing",
+          "80/320"
+        ]
+      ],
+      "resources": {
+        "Second Wind": 2,
+        "Heroic Inspiration": 1
+      },
+      "gear": [
+        "Chain Mail",
+        "Shield",
+        "Longsword",
+        "Spear",
+        "Light Crossbow",
+        "20 bolts",
+        "Dungeoneer's Pack",
+        "Chess set"
+      ],
+      "cash": 18,
+      "personality": {
+        "core": "Дисциплинированный, выдержанный, наблюдательный, уважает компетентность, не титулы.",
+        "values": "Ответственность командира, безопасность товарищей, честный договор.",
+        "flaws": "Иногда чрезмерно осторожен; трудно доверяет неопытным руководителям.",
+        "goals": "Найти надёжную компанию без армейской иерархии, обеспечить себе независимость.",
+        "boundaries": "Не исполнит очевидно безрассудный приказ, не оставит беззащитных под ударом.",
+        "voice": "Спокойные конкретные фразы, вопросы о плане, редкий сухой юмор.",
+        "tactics": "Щит, узкие проходы, Protection реакцией при атаке на союзника в 5 фт.; Sap ослабляет следующую атаку врага; Second Wind при угрозе.",
+        "relationships": "Вара — уважение и шахматное соперничество; Таир — готовность проверить тактические знания на практике; прочие пока незнакомцы."
+      },
+      "ability_scores": {
+        "str": 16,
+        "dex": 12,
+        "con": 15,
+        "int": 10,
+        "wis": 13,
+        "cha": 8
+      },
+      "modifiers": {
+        "str": 3,
+        "dex": 1,
+        "con": 2,
+        "int": 0,
+        "wis": 1,
+        "cha": -1
+      },
+      "level": 1,
+      "proficiency_bonus": 2,
+      "hp": {
+        "max": 14,
+        "current": 14
+      },
+      "hit_dice": {
+        "die": "d10",
+        "remaining": 1,
+        "max": 1
+      },
+      "speed": 30,
+      "initiative": 1,
+      "saving_throws": {
+        "str": 5,
+        "dex": 1,
+        "con": 4,
+        "int": 0,
+        "wis": 1,
+        "cha": -1
+      },
+      "skill_bonuses": {
+        "Athletics": 5,
+        "Intimidation": 1,
+        "Perception": 3,
+        "Insight": 3,
+        "Survival": 3
+      },
+      "passive_perception": 13,
+      "conditions": [],
+      "exhaustion": 0,
+      "concentration": null,
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "status": "пробный участник, самостоятельный NPC",
+      "xp_next": 300
+    },
+    {
+      "id": "mira",
+      "name": "Мира Эллвуд",
+      "species": "Human",
+      "class": "Cleric",
+      "background": "Acolyte",
+      "hd": 8,
+      "ac": 16,
+      "armor": "Chain Shirt + Shield",
+      "xp": 75,
+      "skills": [
+        "Insight",
+        "Religion",
+        "Medicine",
+        "Persuasion",
+        "History"
+      ],
+      "saves": [
+        "wis",
+        "cha"
+      ],
+      "tools": [
+        "Calligrapher's Supplies"
+      ],
+      "languages": [
+        "Common",
+        "Celestial",
+        "Dwarvish"
+      ],
+      "feats": [
+        "Magic Initiate (Cleric; WIS)",
+        "Healer"
+      ],
+      "features": [
+        "Resourceful",
+        "Skillful",
+        "Versatile",
+        "Divine Order: Protector",
+        "Spellcasting"
+      ],
+      "mastery": {},
+      "attacks": [
+        [
+          "Mace",
+          3,
+          "1d6+1 bludgeoning",
+          "5"
+        ],
+        [
+          "Light Crossbow",
+          2,
+          "1d8 piercing",
+          "80/320"
+        ]
+      ],
+      "spells": {
+        "ability": "wis",
+        "cantrips": [
+          "Sacred Flame",
+          "Guidance",
+          "Thaumaturgy",
+          "Light",
+          "Spare the Dying"
+        ],
+        "prepared": [
+          "Bless",
+          "Guiding Bolt",
+          "Healing Word",
+          "Cure Wounds",
+          "Sanctuary (Magic Initiate)"
+        ],
+        "slots": 2,
+        "dc": 13,
+        "attack": 5
+      },
+      "resources": {
+        "Magic Initiate free": 1,
+        "Heroic Inspiration": 1
+      },
+      "gear": [
+        "Chain Shirt",
+        "Shield",
+        "Mace",
+        "Light Crossbow",
+        "20 bolts",
+        "Holy Symbol of Lathander",
+        "Healer's Kit (10 uses)",
+        "Priest's Pack",
+        "Calligrapher's Supplies"
+      ],
+      "cash": 10,
+      "personality": {
+        "core": "Сострадательная, принципиальная, спокойная, умеет возражать без агрессии.",
+        "values": "Надежда, обновление, достоинство больного, личная ответственность, вера в Латандера.",
+        "flaws": "С трудом принимает невозможность спасти всех; может истощать себя ради других.",
+        "goals": "Помогать больным, развивать целительское искусство, увидеть мир вне храмов.",
+        "boundaries": "Не откажется от веры по требованию спутника; не оправдывает жестокость волей бога; не оставляет раненых без помощи.",
+        "voice": "Мягко и конкретно, без постоянных проповедей.",
+        "tactics": "Bless при серьёзном столкновении, Healing Word при падении союзника, Guiding Bolt и Sacred Flame при безопасной позиции; Healer для экономии магии.",
+        "relationships": "Таир — договор взаимного уважения при разной вере; Лириэль — доброжелательное знакомство; другие пока новые."
+      },
+      "ability_scores": {
+        "str": 13,
+        "dex": 10,
+        "con": 14,
+        "int": 10,
+        "wis": 16,
+        "cha": 12
+      },
+      "modifiers": {
+        "str": 1,
+        "dex": 0,
+        "con": 2,
+        "int": 0,
+        "wis": 3,
+        "cha": 1
+      },
+      "level": 1,
+      "proficiency_bonus": 2,
+      "hp": {
+        "max": 10,
+        "current": 10
+      },
+      "hit_dice": {
+        "die": "d8",
+        "remaining": 1,
+        "max": 1
+      },
+      "speed": 30,
+      "initiative": 0,
+      "saving_throws": {
+        "str": 1,
+        "dex": 0,
+        "con": 2,
+        "int": 0,
+        "wis": 5,
+        "cha": 3
+      },
+      "skill_bonuses": {
+        "Insight": 5,
+        "Religion": 2,
+        "Medicine": 5,
+        "Persuasion": 3,
+        "History": 2
+      },
+      "passive_perception": 13,
+      "conditions": [],
+      "exhaustion": 0,
+      "concentration": null,
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "status": "пробный участник, самостоятельный NPC",
+      "xp_next": 300
+    },
+    {
+      "id": "ren",
+      "name": "Рен Вейрис",
+      "species": "Tiefling (Infernal)",
+      "class": "Rogue",
+      "background": "Criminal",
+      "hd": 8,
+      "ac": 15,
+      "armor": "Studded Leather",
+      "xp": 100,
+      "skills": [
+        "Stealth",
+        "Sleight of Hand",
+        "Investigation",
+        "Acrobatics",
+        "Deception",
+        "Perception"
+      ],
+      "expertise": [
+        "Stealth",
+        "Thieves' Tools"
+      ],
+      "saves": [
+        "dex",
+        "int"
+      ],
+      "tools": [
+        "Thieves' Tools"
+      ],
+      "languages": [
+        "Common",
+        "Infernal",
+        "Elvish",
+        "Thieves' Cant"
+      ],
+      "feats": [
+        "Alert"
+      ],
+      "features": [
+        "Sneak Attack 1d6",
+        "Expertise",
+        "Thieves' Cant",
+        "Weapon Mastery",
+        "Darkvision 60",
+        "Fire Resistance",
+        "Otherworldly Presence (Thaumaturgy)",
+        "Infernal Legacy (Fire Bolt; CHA)"
+      ],
+      "mastery": {
+        "Dagger": "Nick",
+        "Shortbow": "Vex"
+      },
+      "attacks": [
+        [
+          "Dagger",
+          5,
+          "1d4+3 piercing",
+          "20/60"
+        ],
+        [
+          "Shortbow",
+          5,
+          "1d6+3 piercing",
+          "80/320"
+        ]
+      ],
+      "resources": {},
+      "gear": [
+        "Studded Leather",
+        "2 Daggers",
+        "Shortbow",
+        "20 arrows",
+        "Thieves' Tools",
+        "Burglar's Pack",
+        "Playing cards"
+      ],
+      "cash": 8,
+      "personality": {
+        "core": "Остроумный, осторожный, изобретательный, ценит собственную свободу и профессиональное признание.",
+        "values": "Равная доля, разумный риск, честность внутри команды, возможность уйти.",
+        "flaws": "Азартен, уклоняется от неприятных вопросов шутками, неохотно рискует ради незнакомцев.",
+        "goals": "Стабильный заработок, достойная компания, доказать ценность своей работы без бессмысленного риска.",
+        "boundaries": "Не жертвует собой по чужому приказу; требует остановиться при обнаружении ловушки; не согласен на меньшую долю из-за роли.",
+        "voice": "Шутливые замечания, словесные уловки, серьёзный тон при обсуждении риска.",
+        "tactics": "Разведка, обход, Sneak Attack при выполнении условий, короткий лук или два кинжала с Nick; избегает открытого фронта.",
+        "relationships": "Таир — интерес к принципу соразмерности, осторожное доверие; Нелла — лёгкая дружеская перепалка; остальные новые."
+      },
+      "ability_scores": {
+        "str": 8,
+        "dex": 16,
+        "con": 14,
+        "int": 13,
+        "wis": 12,
+        "cha": 10
+      },
+      "modifiers": {
+        "str": -1,
+        "dex": 3,
+        "con": 2,
+        "int": 1,
+        "wis": 1,
+        "cha": 0
+      },
+      "level": 1,
+      "proficiency_bonus": 2,
+      "hp": {
+        "max": 10,
+        "current": 10
+      },
+      "hit_dice": {
+        "die": "d8",
+        "remaining": 1,
+        "max": 1
+      },
+      "speed": 30,
+      "initiative": 5,
+      "saving_throws": {
+        "str": -1,
+        "dex": 5,
+        "con": 2,
+        "int": 3,
+        "wis": 1,
+        "cha": 0
+      },
+      "skill_bonuses": {
+        "Stealth": 7,
+        "Sleight of Hand": 5,
+        "Investigation": 3,
+        "Acrobatics": 5,
+        "Deception": 2,
+        "Perception": 3
+      },
+      "passive_perception": 13,
+      "conditions": [],
+      "exhaustion": 0,
+      "concentration": null,
+      "death_saves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "status": "пробный участник, самостоятельный NPC",
+      "xp_next": 300
+    }
+  ],
+  "development_log": []
+}
