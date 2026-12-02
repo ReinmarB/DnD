@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign_id": "predel_2650",
+  "setting": "Предел",
+  "ruleset": "D&D 2024 / SRD 5.2.1 adaptation",
+  "year": 2650,
+  "status": "awaiting_character_creation",
+  "character": null,
+  "party": [],
+  "location": {
+    "system": "Звезда Барнарда",
+    "site": "Транзитный комплекс «Каскад»",
+    "confirmed_in_play": false
+  },
+  "in_game_date": null,
+  "inventory": [],
+  "credits": null,
+  "ship": null,
+  "quests": [],
+  "known_npcs": [],
+  "session_log": [],
+  "last_scene": null,
+  "notes": "Начальная точка предложена мастером, но пока не разыграна. Не переносить сюда данные Эмерика Равенмира."
+}
