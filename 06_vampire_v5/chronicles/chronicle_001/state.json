@@ -223,7 +223,7 @@
     },
     "clan_bane": {
       "severity": 1,
-      "preference": null
+      "preference": "Люди, пережившие реальную непосредственную угрозу собственной смерти"
     },
     "clan_compulsion": "Arrogance",
     "embrace": {
@@ -231,7 +231,6 @@
       "category": "fledgling",
       "creation_pending": true,
       "choices_pending": [
-        "Предпочтительный тип крови",
         "Три Опоры, по одной на Убеждение"
       ],
       "adjudications": [
