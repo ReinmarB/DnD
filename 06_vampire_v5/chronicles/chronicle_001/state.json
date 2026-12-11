@@ -70,15 +70,20 @@
     "disciplines": {
       "fortitude": {
         "level": 2,
-        "powers": []
+        "powers": [
+          "Resilience",
+          "Unswayable Mind"
+        ]
       },
       "presence": {
         "level": 1,
-        "powers": []
+        "powers": [
+          "Daunt"
+        ]
       }
     },
     "health": {
-      "max": 6,
+      "max": 8,
       "superficial": 0,
       "aggravated": 0
     },
@@ -226,7 +231,6 @@
       "category": "fledgling",
       "creation_pending": true,
       "choices_pending": [
-        "Две способности Стойкости (минимум одна первого уровня), одна способность Присутствия первого уровня",
         "Предпочтительный тип крови",
         "Три Опоры, по одной на Убеждение"
       ],
