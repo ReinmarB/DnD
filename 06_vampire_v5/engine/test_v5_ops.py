@@ -4,6 +4,7 @@ from v5_state_ops import set_hunger, apply_rouse, damage, heal, earn_xp, spend_x
 
 def sample():
     return {"schema_version": 1, "ruleset": "V5", "chronicle_id": "test", "status": "active",
+            "period": "2026", "country": "Fictional Republic", "city": "Example City",
             "public_log": [], "npc_registry": [], "factions": [],
             "character": {
                 "character_id": "pc1", "name": "Test", "hunger": 2, "humanity": 7,
