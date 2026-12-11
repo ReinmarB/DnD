@@ -1,0 +1,32 @@
+name: Vampire V5 Python tests
+
+on:
+  push:
+    paths:
+      - '06_vampire_v5/**'
+      - '.github/workflows/vtm-v5-tests.yml'
+  pull_request:
+    paths:
+      - '06_vampire_v5/**'
+      - '.github/workflows/vtm-v5-tests.yml'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate V5 dice and state
+        run: python -m unittest discover -s 06_vampire_v5/engine -p 'test_*.py' -v
+      - name: Validate initial chronicle JSON
+        run: |
+          python - <<'PY'
+          import json, sys
+          sys.path.insert(0, "06_vampire_v5/engine")
+          from v5_state import validate
+          with open("06_vampire_v5/chronicles/chronicle_001/state.json", encoding="utf-8") as f:
+              validate(json.load(f))
+          print("Initial V5 chronicle JSON: valid")
+          PY
