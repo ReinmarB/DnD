@@ -67,7 +67,16 @@
     "humanity": 8,
     "stains": 0,
     "blood_potency": 1,
-    "disciplines": {},
+    "disciplines": {
+      "fortitude": {
+        "level": 2,
+        "powers": []
+      },
+      "presence": {
+        "level": 1,
+        "powers": []
+      }
+    },
     "health": {
       "max": 6,
       "superficial": 0,
@@ -217,7 +226,7 @@
       "category": "fledgling",
       "creation_pending": true,
       "choices_pending": [
-        "Распределение 2+1 точек клановых Дисциплин и силы",
+        "Две способности Стойкости (минимум одна первого уровня), одна способность Присутствия первого уровня",
         "Предпочтительный тип крови",
         "Три Опоры, по одной на Убеждение"
       ],
