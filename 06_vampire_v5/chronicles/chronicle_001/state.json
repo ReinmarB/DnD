@@ -4,8 +4,8 @@
   "chronicle_id": "chronicle_001",
   "status": "awaiting_character_creation",
   "character": null,
-  "city": null,
-  "period": null,
+  "city": "Москва",
+  "period": "2007",
   "in_game_datetime": null,
   "chronicle_tenets": [],
   "public_log": [],
@@ -15,8 +15,8 @@
   "masquerade_incidents": [],
   "pending_events": [],
   "last_scene": null,
-  "notes": "Эпоха, страна, город, персонаж и сюжет не выбраны. Мир — альтернативная версия реальной истории; современная политика и действующие политики вымышлены. Мастерские тайны не помещать в публичный журнал.",
-  "country": null,
+  "notes": "Исторические координаты выбраны игроком. Точная дата, развилка, тема, границы и персонаж еще не согласованы.",
+  "country": "Россия",
   "divergence_point": null,
   "history_notes": []
 }
