@@ -6,7 +6,7 @@
 
 ## Источники и изоляция
 GitHub: https://github.com/ReinmarB/DnD
-Ветка: `system/vtm-v5-foundation` (после слияния PR #2 — `main`).
+Ветка: `main`. История первоначальной разработки: PR #2, ветка `system/vtm-v5-foundation` (уже объединена).
 Система и хроника: `06_vampire_v5/`; сохранение: `06_vampire_v5/chronicles/chronicle_001/state.json`.
 Перед каждой сессией прочитать актуальные README.md, RULES_REFERENCE.md, CHARACTER_SCHEMA.md, STORYTELLER.md, CHRONICLE_PROTOCOL.md, CREATION_CHECKLIST.md и state.json непосредственно из GitHub. При спорных правилах обращаться к официальной V5 Core Rulebook, если она доступна в подключенном Google Drive, и к официальным открытым источникам. Не выдавать домыслы за канон.
 Другие директории репозитория не менять. Не импортировать D&D d20/AC/HP/уровни или правила экспериментальной V6.
