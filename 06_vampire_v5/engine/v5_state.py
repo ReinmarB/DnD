@@ -18,6 +18,10 @@ def validate(state):
         raise ValueError("Missing chronicle ID")
     if state.get("status") not in ("awaiting_character_creation", "active", "paused", "completed"):
         raise ValueError("Invalid status")
+    if state.get("status") == "active":
+        for field in ("period", "country", "city"):
+            if not isinstance(state.get(field), str) or not state[field].strip():
+                raise ValueError(f"Active chronicle requires {field}")
     if not isinstance(state.get("public_log"), list) or not isinstance(state.get("npc_registry"), list):
         raise ValueError("Invalid logs")
     if not isinstance(state.get("factions"), list):
