@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "ruleset": "V5",
+  "chronicle_id": "chronicle_001",
+  "status": "awaiting_character_creation",
+  "character": null,
+  "city": null,
+  "period": null,
+  "in_game_datetime": null,
+  "chronicle_tenets": [],
+  "public_log": [],
+  "npc_registry": [],
+  "factions": [],
+  "relationships": [],
+  "masquerade_incidents": [],
+  "pending_events": [],
+  "last_scene": null,
+  "notes": "Ни персонаж, ни город, ни сюжет не выбраны. Секреты Рассказчика хранить отдельно от публичного журнала."
+}
