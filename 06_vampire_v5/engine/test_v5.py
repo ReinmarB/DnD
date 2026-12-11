@@ -42,6 +42,28 @@ class TestDice(unittest.TestCase):
         self.assertEqual(rouse(2, rng=lambda n: 9)["hunger_after"], 2)
         self.assertEqual(rouse(5, rng=lambda n: 0)["hunger_after"], 5)
 
+    def test_active_requires_historical_coordinates(self):
+        base = {"schema_version": 1, "ruleset": "V5", "chronicle_id": "test",
+                "status": "active", "character": {
+                    "character_id": "pc1", "name": "Test",
+                    "attributes": {k: 2 for k in ("strength", "dexterity", "stamina",
+                        "charisma", "manipulation", "composure", "intelligence", "wits", "resolve")},
+                    "skills": {}, "disciplines": {}, "hunger": 1, "humanity": 7,
+                    "stains": 0, "blood_potency": 1,
+                    "health": {"max": 5, "superficial": 0, "aggravated": 0},
+                    "willpower": {"max": 4, "superficial": 0, "aggravated": 0},
+                    "xp": {"earned": 0, "spent": 0, "available": 0}},
+                "public_log": [], "npc_registry": [], "factions": []}
+        with self.assertRaisesRegex(ValueError, "period"):
+            validate(base)
+        base.update(period="1890", country="United Kingdom", city="London")
+        self.assertIs(validate(base), base)
+
+    def test_tracker_pool_without_hunger(self):
+        r = pool(4, 0, 2, rng=lambda n: 9)
+        self.assertEqual(len(r["hunger"]), 0)
+        self.assertEqual(len(r["normal"]), 4)
+
     def test_validation_initial(self):
         state = {"schema_version": 1, "ruleset": "V5", "chronicle_id": "test",
                  "status": "awaiting_character_creation", "character": None,
