@@ -300,7 +300,7 @@ def effect(s,e):
     if op=="resource":return spend_resource(c,e["name"],e.get("amount",1))
     if op=="exhaustion":
         c["exhaustion"]=integer(c["exhaustion"]+integer(e["delta"],-6,6),0,6)
-        if c["exhaustion"]==6:c["dead"]=True
+        if c["exhaustion"]==6:c["dead"]=True;c["hp"]["current"]=0
         derive(c);return c["exhaustion"]
     if op=="death_save":
         require(c["hp"]["current"]==0 and not c["dead"] and not c["stable"],"no death save")
@@ -339,7 +339,10 @@ def effect(s,e):
         k=c["specialization"];extra=e.get("expertise",[])
         count=2 if (l==6 and k in ("Оперативник","Переговорщик")) else 1 if l==10 and k=="Инженер" else 0
         if count:
-            require(len(extra)==len(set(extra))==min(count,len(set(c["skills"])-set(c["expertise"]))) and set(extra)<=set(c["skills"])-set(c["expertise"]),"expertise selection")
+            pool=set(c["skills"])-set(c["expertise"])
+            if k=="Переговорщик":pool&={"Переговоры","Обман","Проницательность","Запугивание","Выступление"}
+            if k=="Инженер":pool&={"Инженерия","Анализ данных","Наука","Расследование","Медицина","Навигация"}
+            require(len(extra)==len(set(extra))==min(count,len(pool)) and set(extra)<=pool,"expertise selection")
             if k=="Переговорщик":require(set(extra)<=set(("Переговоры","Обман","Проницательность","Запугивание","Выступление")),"social expertise")
             if k=="Инженер":require(set(extra)<=set(("Инженерия","Анализ данных","Наука","Расследование","Медицина","Навигация")),"technical expertise")
         else:require(not extra,"no elective expertise")
@@ -454,8 +457,11 @@ def effect(s,e):
         b=s["combat"];require(b is not None,"no combat")
         i=b["index"]+1
         if i==len(b["order"]):
-            result=advance(s,5 if b["scale"]=="ship" else 1)
-            require(not result["remaining"],"resolve due event before ending round")
+            result=advance(s,b.get("pending_round_ticks",5 if b["scale"]=="ship" else 1))
+            if result["remaining"]:
+                b["pending_round_ticks"]=result["remaining"]
+                return {"turn":b["order"][b["index"]],"round":b["round"],**result}
+            b.pop("pending_round_ticks",None)
             b["round"]+=1;i=0
         else:result={}
         b["index"]=i;b["spent"][b["order"][i]]=[]

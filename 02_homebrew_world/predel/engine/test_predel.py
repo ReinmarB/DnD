@@ -96,6 +96,13 @@ class TestPredel(unittest.TestCase):
         s=run(active(),{"op":"combat_start","participants":{"player":2,"npc":0},"scale":"ship"})
         s=run(s,{"op":"combat_next"},{"op":"combat_next"})
         self.assertEqual(s["tick"],5)
+    def test_round_interruption(self):
+        s=run(active(),{"op":"event","id":"e","actor":"world","delay":2,"summary":"Event"},{"op":"combat_start","participants":{"player":2,"npc":0},"scale":"ship"})
+        s=run(s,{"op":"combat_next"},{"op":"combat_next"})
+        self.assertEqual(s["tick"],2)
+        s=run(s,{"op":"resolve_event","id":"e","outcome":"Occurred"},{"op":"combat_next"})
+        self.assertEqual(s["tick"],5)
+        self.assertEqual(s["combat"]["round"],2)
     def test_ammo(self):
         s=active();before=s["character"]["weapons"]["пистолет"]["loaded"]
         s=run(s,{"op":"attack","weapon":"пистолет","ac":12})
