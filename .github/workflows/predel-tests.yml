@@ -1,0 +1,23 @@
+name: PREDEL engine tests
+on:
+  push:
+    branches: ['world/predel-2650-foundation']
+    paths: ['02_homebrew_world/predel/**', '05_campaigns/predel_2650/**', '.github/workflows/predel-tests.yml']
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s 02_homebrew_world/predel/engine -p 'test_*.py' -v
+      - run: |
+          python - <<'PY'
+          import sys,json
+          sys.path.insert(0,'02_homebrew_world/predel/engine')
+          import predel
+          with open('05_campaigns/predel_2650/state.json',encoding='utf-8') as f: predel.validate(json.load(f))
+          print('Campaign schema validated')
+          PY
